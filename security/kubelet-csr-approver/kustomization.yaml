@@ -6,7 +6,7 @@ helmCharts:
   namespace: kube-system
   includeCRDs: true
   releaseName: kubelet-csr-approver
-  version: 1.2.16
+  version: 1.3.0
   repo: https://postfinance.github.io/kubelet-csr-approver
   additionalValuesFiles:
   - values.additional.yaml
